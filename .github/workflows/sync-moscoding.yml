@@ -1,6 +1,5 @@
 # Копия набора для Moscow Coding School: github.com/moscoding/vibecoding-kit.
-# Ученики школы проходят те же уроки, но платформа ведёт их в копию без имени Guide DAO: связи школ
-# ученики видеть не должны. Копию собирает .github/sync/moscoding_copy.py после каждого пуша в main.
+# Копию собирает .github/sync/moscoding_copy.py после каждого пуша в main.
 #
 # Секрет MOSCODING_DEPLOY_KEY — закрытая часть SSH-ключа; открытая добавлена в moscoding/vibecoding-kit →
 # Settings → Deploy keys с правом записи.

@@ -4,11 +4,10 @@
     python3 moscoding_copy.py ПАПКА-НАБОРА-GUIDEDAO ПАПКА-КЛОНА-MOSCODING
     python3 moscoding_copy.py --message < сообщение-коммита
 
-Ученики Moscow Coding School проходят те же уроки, что и ученики Guide DAO, но платформа ведёт их
-в копии наборов на github.com/moscoding без имени Guide DAO: ученики не должны видеть связь школ
-(решение владельца 24.10.2026, lms: shared/brands.mjs). Копию собирает этот скрипт, а запускает
-.github/workflows/sync-moscoding.yml при каждом пуше в main, поэтому копия не отстаёт от набора.
-Скрипт одинаковый в guidedao/claude-code-kit, vibecoding-kit и llm-wiki-agent.
+Набор публикуется ещё и копией на github.com/moscoding под именем Moscow Coding School. Копию собирает
+этот скрипт, а запускает .github/workflows/sync-moscoding.yml при каждом пуше в main, поэтому копия
+не отстаёт от набора. Скрипт одинаковый в guidedao/claude-code-kit, vibecoding-kit,
+vibecoding-capstone-starter и llm-wiki-agent.
 
 Копирует все файлы набора, кроме .git и файлов самой синхронизации, заменяет в текстовых файлах
 имя и адреса Guide DAO на Moscow Coding School и удаляет из копии файлы, которых в наборе больше
